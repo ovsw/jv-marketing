@@ -13,6 +13,10 @@
         "-c",
         "cd \"${CLAUDE_PROJECT_DIR:-.}/apps/phx-studio\" && SANITY_AUTH_TOKEN=\"$(. ./.env >/dev/null 2>&1; printf %s \"${SANITY_AUTH_TOKEN}\")\" exec npx -y mcp-remote@0.1.38 https://mcp.sanity.io --transport http-only --header \"Authorization: Bearer \\${SANITY_AUTH_TOKEN}\""
       ]
+    },
+    "Neon": {
+      "type": "http",
+      "url": "https://mcp.neon.tech/mcp"
     }
   }
 }
